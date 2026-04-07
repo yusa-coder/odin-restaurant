@@ -1,0 +1,13 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restaurant page (Webpack + tabbed browsing)",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {}
+}
+
+  
